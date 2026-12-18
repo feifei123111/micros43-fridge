@@ -17,6 +17,13 @@ Drafts that made the shortlist:
    Everyone has reopened that door two minutes after closing it,
    fully aware nothing changed, and "received new information"
    names the delusion precisely. The timestamp does the timing.
+
+Revision pass: the two-minute gap is the joke's engine, so I
+checked alternatives like "since dinner" and "since I last
+checked" - both blur the absurdity. 11:58 implies a refresh
+interval no fridge has ever honoured, and that false precision
+is funnier than any vaguer phrasing. Line unchanged; validation
+tightened below.
 """
 
 import os
@@ -29,6 +36,7 @@ LINE = (
 
 
 def main() -> None:
+    assert LINE.strip() == LINE, "no surrounding whitespace"
     assert "\n" not in LINE
     assert LINE.endswith(".")
     assert 1 <= len(LINE) <= 280, f"{len(LINE)} chars outside the gate"
